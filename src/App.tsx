@@ -66,39 +66,40 @@ export default function App() {
     <div className="min-h-screen bg-slate-50 font-sans text-slate-900">
       {/* Header */}
       <header className="bg-primary text-primary-foreground shadow-lg sticky top-0 z-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 sm:h-24 flex items-center justify-between">
           {/* Left Corner: Indian National Emblem */}
-          <div className="flex items-center gap-4">
-            <div className="bg-white p-1.5 rounded-sm shadow-sm">
+          <div className="flex items-center gap-2 sm:gap-4">
+            <div className="bg-white p-1 rounded-sm shadow-sm">
               <img 
                 src="https://upload.wikimedia.org/wikipedia/commons/5/55/Emblem_of_India.svg" 
                 alt="Indian National Emblem" 
-                className="h-16 w-auto"
+                className="h-10 sm:h-16 w-auto"
                 referrerPolicy="no-referrer"
               />
             </div>
             <div className="hidden sm:block">
-              <h1 className="text-2xl font-bold tracking-tight">BNPL Services</h1>
-              <p className="text-xs opacity-90 uppercase tracking-widest font-medium">Dhenkanal Division</p>
+              <h1 className="text-xl sm:text-2xl font-bold tracking-tight">BNPL Services</h1>
+              <p className="text-[10px] sm:text-xs opacity-90 uppercase tracking-widest font-medium">Dhenkanal Division</p>
             </div>
           </div>
 
           {/* Center: Title for Mobile */}
-          <div className="sm:hidden text-center">
-            <h1 className="text-xl font-bold tracking-tight">BNPL Services</h1>
+          <div className="sm:hidden text-center flex-1 px-2">
+            <h1 className="text-lg font-bold tracking-tight leading-tight">BNPL Services</h1>
+            <p className="text-[10px] opacity-80 uppercase tracking-tighter">Dhenkanal Division</p>
           </div>
 
           {/* Right Corner: India Post Logo */}
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2 sm:gap-4">
             <nav className="hidden md:flex items-center gap-4 mr-2">
               <Button variant="ghost" size="sm" className="text-white hover:bg-white/10">Home</Button>
               <Button variant="ghost" size="sm" className="text-white hover:bg-white/10">Reports</Button>
             </nav>
-            <div className="bg-white p-2 rounded-lg shadow-sm">
+            <div className="bg-white p-1 sm:p-2 rounded-lg shadow-sm">
               <img 
                 src="https://upload.wikimedia.org/wikipedia/en/3/32/India_Post.svg" 
                 alt="India Post Logo" 
-                className="h-12 w-auto"
+                className="h-8 sm:h-12 w-auto"
                 referrerPolicy="no-referrer"
               />
             </div>
@@ -112,7 +113,7 @@ export default function App() {
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            className="text-4xl font-extrabold text-slate-900 sm:text-5xl"
+            className="text-3xl font-extrabold text-slate-900 sm:text-4xl md:text-5xl"
           >
             Welcome to <span className="text-primary">BNPL Services</span>
           </motion.h2>
@@ -120,7 +121,7 @@ export default function App() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="max-w-2xl mx-auto text-xl text-slate-600"
+            className="max-w-2xl mx-auto text-lg sm:text-xl text-slate-600 px-2"
           >
             Streamlined management for Book Now Pay Later services at India Post.
           </motion.p>
@@ -248,12 +249,12 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
           <div className="flex flex-col items-center gap-6">
             <Button 
-              className="bg-primary hover:bg-red-700 text-white px-8 py-6 h-auto text-lg font-bold rounded-full shadow-lg hover:shadow-primary/20 transition-all"
+              className="bg-primary hover:bg-red-700 text-white px-4 sm:px-8 py-4 sm:py-6 h-auto text-sm sm:text-lg font-bold rounded-2xl sm:rounded-full shadow-lg hover:shadow-primary/20 transition-all whitespace-normal text-center max-w-full"
             >
               Prepared by Kalandi Charan Sahoo, Office Assistant, Divisional Office, Dhenkanal Postal Division
             </Button>
             
-            <p className="text-slate-500 text-sm">
+            <p className="text-slate-500 text-xs sm:text-sm">
               © 2024 India Post - Dhenkanal Division. All Rights Reserved.
             </p>
           </div>
