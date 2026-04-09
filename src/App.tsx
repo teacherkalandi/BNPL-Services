@@ -35,7 +35,7 @@ export default function App() {
       description: "Real-time analytics and performance metrics for BNPL services.",
       icon: <LayoutDashboard className="w-8 h-8 text-primary" />,
       color: "bg-red-50",
-      link: "https://bnpldashboarddkldvn.edgeone.app/"
+      link: "https://contractual-customer.vercel.app/"
     },
     {
       title: "BNPL PPT",
