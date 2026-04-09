@@ -66,27 +66,43 @@ export default function App() {
     <div className="min-h-screen bg-slate-50 font-sans text-slate-900">
       {/* Header */}
       <header className="bg-primary text-primary-foreground shadow-lg sticky top-0 z-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+          {/* Left Corner: Indian National Emblem */}
           <div className="flex items-center gap-4">
-            <div className="bg-white p-2 rounded-lg">
+            <div className="bg-white p-1.5 rounded-sm shadow-sm">
               <img 
-                src="https://upload.wikimedia.org/wikipedia/en/thumb/8/8c/India_Post_Logo.svg/1200px-India_Post_Logo.svg.png" 
-                alt="India Post Logo" 
-                className="h-10 w-auto"
+                src="https://upload.wikimedia.org/wikipedia/commons/5/55/Emblem_of_India.svg" 
+                alt="Indian National Emblem" 
+                className="h-16 w-auto"
                 referrerPolicy="no-referrer"
               />
             </div>
-            <div>
+            <div className="hidden sm:block">
               <h1 className="text-2xl font-bold tracking-tight">BNPL Services</h1>
-              <p className="text-xs opacity-90 uppercase tracking-widest font-medium">India Post Branding</p>
+              <p className="text-xs opacity-90 uppercase tracking-widest font-medium">Dhenkanal Division</p>
             </div>
           </div>
-          <nav className="hidden md:flex items-center gap-6">
-            <Button variant="ghost" className="text-white hover:bg-white/10">Home</Button>
-            <Button variant="ghost" className="text-white hover:bg-white/10">Services</Button>
-            <Button variant="ghost" className="text-white hover:bg-white/10">Reports</Button>
-            <Button variant="secondary" className="font-semibold">Support</Button>
-          </nav>
+
+          {/* Center: Title for Mobile */}
+          <div className="sm:hidden text-center">
+            <h1 className="text-xl font-bold tracking-tight">BNPL Services</h1>
+          </div>
+
+          {/* Right Corner: India Post Logo */}
+          <div className="flex items-center gap-4">
+            <nav className="hidden md:flex items-center gap-4 mr-2">
+              <Button variant="ghost" size="sm" className="text-white hover:bg-white/10">Home</Button>
+              <Button variant="ghost" size="sm" className="text-white hover:bg-white/10">Reports</Button>
+            </nav>
+            <div className="bg-white p-2 rounded-lg shadow-sm">
+              <img 
+                src="https://upload.wikimedia.org/wikipedia/en/3/32/India_Post.svg" 
+                alt="India Post Logo" 
+                className="h-12 w-auto"
+                referrerPolicy="no-referrer"
+              />
+            </div>
+          </div>
         </div>
       </header>
 
@@ -106,7 +122,7 @@ export default function App() {
             transition={{ delay: 0.1 }}
             className="max-w-2xl mx-auto text-xl text-slate-600"
           >
-            Streamlined management for Buy Now Pay Later services at India Post.
+            Streamlined management for Book Now Pay Later services at India Post.
           </motion.p>
         </section>
 
@@ -212,7 +228,7 @@ export default function App() {
             </h4>
             <p className="text-slate-600">
               Phone: +91 6762 224XXX<br />
-              Email: do.dhenkanal@indiapost.gov.in
+              Email: dakshiksha@gmail.com
             </p>
           </div>
           <div className="space-y-4">
