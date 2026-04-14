@@ -28,14 +28,15 @@ export default function App() {
       title: "Advance Customer Data",
       description: "Track advance payments and customer credit information.",
       icon: <UserPlus className="w-8 h-8 text-primary" />,
-      color: "bg-red-50"
+      color: "bg-red-50",
+      link: "https://docs.google.com/spreadsheets/d/1vn6sGUOy2STwsFihUUjmdcww0IRZBpXiUMy_9JRgY-A/edit?gid=1288268905#gid=1288268905"
     },
     {
       title: "BNPL Dash Board",
       description: "Real-time analytics and performance metrics for BNPL services.",
       icon: <LayoutDashboard className="w-8 h-8 text-primary" />,
       color: "bg-red-50",
-      link: "https://contractual-customer.vercel.app/"
+      link: "https://bnpl-dashboard.vercel.app/"
     },
     {
       title: "BNPL PPT",
