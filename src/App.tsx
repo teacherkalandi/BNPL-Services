@@ -79,14 +79,14 @@ export default function App() {
               />
             </div>
             <div className="hidden sm:block">
-              <h1 className="text-xl sm:text-2xl font-bold tracking-tight">BNPL Services</h1>
+              <h1 className="text-xl sm:text-2xl font-bold tracking-tight">Mail Branch</h1>
               <p className="text-[10px] sm:text-xs opacity-90 uppercase tracking-widest font-medium">Dhenkanal Division</p>
             </div>
           </div>
 
           {/* Center: Title for Mobile */}
           <div className="sm:hidden text-center flex-1 px-2">
-            <h1 className="text-lg font-bold tracking-tight leading-tight">BNPL Services</h1>
+            <h1 className="text-lg font-bold tracking-tight leading-tight">Mail Branch</h1>
             <p className="text-[10px] opacity-80 uppercase tracking-tighter">Dhenkanal Division</p>
           </div>
 
@@ -95,6 +95,9 @@ export default function App() {
             <nav className="hidden md:flex items-center gap-4 mr-2">
               <Button variant="ghost" size="sm" className="text-white hover:bg-white/10">Home</Button>
               <Button variant="ghost" size="sm" className="text-white hover:bg-white/10">Reports</Button>
+              <a href="https://dakshiksha.netlify.app/" target="_blank" rel="noopener noreferrer">
+                <Button variant="ghost" size="sm" className="text-white hover:bg-white/10 font-bold border border-white/20">DakShikha</Button>
+              </a>
             </nav>
             <div className="bg-white p-1 sm:p-2 rounded-lg shadow-sm">
               <img 
@@ -116,7 +119,7 @@ export default function App() {
             animate={{ opacity: 1, y: 0 }}
             className="text-3xl font-extrabold text-slate-900 sm:text-4xl md:text-5xl"
           >
-            Welcome to <span className="text-primary">BNPL Services</span>
+            Welcome to <span className="text-primary">Mail Branch</span>
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
