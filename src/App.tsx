@@ -44,6 +44,13 @@ export default function App() {
       icon: <FileText className="w-8 h-8 text-primary" />,
       color: "bg-red-50",
       link: "https://drive.google.com/file/d/1H34Ap28JBzehH2N_Nyz3qGvP2aIwPSkI/view?usp=sharing"
+    },
+    {
+      title: "Advance Customer PPT",
+      description: "Access presentations and training materials for Advance Customers.",
+      icon: <FileText className="w-8 h-8 text-primary" />,
+      color: "bg-red-50",
+      link: "https://docs.google.com/presentation/d/1BeTC0gCiNnnRFBhTP4KiO9KmGo5tMp1lX4NWnOFakak/edit?usp=sharing"
     }
   ];
 
@@ -79,14 +86,14 @@ export default function App() {
               />
             </div>
             <div className="hidden sm:block">
-              <h1 className="text-xl sm:text-2xl font-bold tracking-tight">Mail Branch</h1>
+              <h1 className="text-xl sm:text-2xl font-bold tracking-tight">BNPL & Advance Customer</h1>
               <p className="text-[10px] sm:text-xs opacity-90 uppercase tracking-widest font-medium">Dhenkanal Division</p>
             </div>
           </div>
 
           {/* Center: Title for Mobile */}
           <div className="sm:hidden text-center flex-1 px-2">
-            <h1 className="text-lg font-bold tracking-tight leading-tight">Mail Branch</h1>
+            <h1 className="text-lg font-bold tracking-tight leading-tight">BNPL & Advance Customer</h1>
             <p className="text-[10px] opacity-80 uppercase tracking-tighter">Dhenkanal Division</p>
           </div>
 
@@ -119,7 +126,7 @@ export default function App() {
             animate={{ opacity: 1, y: 0 }}
             className="text-3xl font-extrabold text-slate-900 sm:text-4xl md:text-5xl"
           >
-            Welcome to <span className="text-primary">Mail Branch</span>
+            Welcome to <span className="text-primary">BNPL & Advance Customer</span>
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
